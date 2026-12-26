@@ -1,0 +1,29 @@
+{
+ "name": "핸디루틴",
+ "short_name": "핸디루틴",
+ "description": "학교 밖 청소년 습관 챌린지. 커튼 열기부터 하루 한 뼘씩, 매일 출석하고 사진으로 인증해요.",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#2f3bff",
+ "theme_color": "#1a1fc9",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
